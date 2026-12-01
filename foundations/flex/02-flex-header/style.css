@@ -6,6 +6,10 @@
   align-items: center;
   padding: 8px;
 }
+.header {
+  font-family: monospace;
+  background: papayawhip;
+}
 
 .logo {
   font-size: 48px;
@@ -18,10 +22,6 @@
 ul {
   /* this removes the dots on the list items*/
   list-style-type: none;
-  display: flex;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
 }
 
 a {

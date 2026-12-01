@@ -12,10 +12,6 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
-  display: flex; /* added */
-  align-items: center; /* added */
-  /* margin: 8px; /* added then removed */
-  padding: 8px; /* added */
 }
 
 .profile-image {
@@ -39,7 +35,6 @@ button {
   background: rebeccapurple;
   color: white;
   padding: 8px 24px;
-  margin-right: 16px; /* added */
 }
 
 a {
@@ -50,10 +45,4 @@ a {
 
 ul {
   list-style-type: none;
-  display: flex; /* added */
-  gap: 16px; /* added */
-  margin-right: auto; /* added */
-  padding-left: 16px;
-  margin-top: 0; /* added after viewing solution */
-  margin-bottom: 0; /* added after viewing solution */
 }
