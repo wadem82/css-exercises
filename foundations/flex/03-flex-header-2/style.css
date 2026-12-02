@@ -12,6 +12,10 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  /* added below */
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
 }
 
 .profile-image {
@@ -45,4 +49,43 @@ a {
 
 ul {
   list-style-type: none;
+  /* added below */
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 16px;
 }
+
+/* added sections */
+.container-one,
+.container-two {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* I also played around with flex: 1; on just .container one above to achieve the same separation between left and right */
+/* It worked but I would have had .container-one and .container-two each with their own section. */
+
+/*
+   added these edits and achieved identical outcome 
+   decided to add divs as recommended via the readme
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px;
+}
+
+ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+   added this section 
+.links {
+  margin-right: auto;
+  gap: 16px;
+}
+*/
