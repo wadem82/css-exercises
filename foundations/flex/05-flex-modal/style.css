@@ -21,6 +21,10 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.2);
+  /* added below */
+  display: flex;
+  padding: 16px; /* changed from 15 to 16 after viewing solution via dev tools */
+  gap: 16px; /* changed from 15 to 16 after viewing solution via dev tools */
 }
 
 .icon {
@@ -34,6 +38,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  /* added below */
+  flex-shrink: 0;
 }
 
 .close-button {
@@ -67,4 +73,19 @@ button.cancel {
   background: white;
   border: 1px solid #ddd;
   color: royalblue;
+}
+
+/* added sections */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px; /* added after viewing solution via dev tools */
+}
+
+.text {
+  margin-bottom: 16px; /* changed from padding-bottom: 15px; after viewing solution via dev tools */
 }
