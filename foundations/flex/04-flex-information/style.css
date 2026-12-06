@@ -1,15 +1,24 @@
 body {
   font-family: "Courier New", Courier, monospace;
+  /* added below */
+  text-align: center;
+  /* added after viewing solution dev tools */
+  /* initially used flex on title and justify-content: center; to achieve desired result */
 }
 
 img {
   width: 100px;
   height: 100px;
+  /* added below 
+  margin: auto; not needed 
+  */
 }
 
 .title {
   font-size: 36px;
   font-weight: 900;
+  /* added below */
+  margin-bottom: 32px;
 }
 
 /* do not edit this footer */
@@ -23,4 +32,20 @@ img {
   align-items: center;
   justify-content: center;
   background: #eee;
+}
+
+/* added sections */
+.images {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; not used in solution */
+  gap: 52px;
+}
+
+.img {
+  /* display: flex;
+  flex-direction: column;
+  removed above after viewing solution via dev tools */
+  /* above is what was causing the 5-6 pixel difference between my images/text and the solution html */
+  max-width: 200px; /* changed to max-width after viewing solution via dev tools */
 }
